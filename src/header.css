@@ -1,0 +1,194 @@
+/* ...existing code... */
+:root{
+  --accent-1: #7ad7ff;
+  --accent-2: #2b83c7;
+  --page-bg-start: rgba(250,253,255,0.6);
+  --page-bg-end:   rgba(245,249,255,0.3);
+  --text: #0f1724;
+  --muted: #6b7280;
+}
+
+/* make header background match other component color */
+.header{
+    position: relative;
+    width: 100%;
+    left: 0;
+    right: 0;
+    padding: 28px 0;
+    background: linear-gradient(180deg, var(--page-bg-start), var(--page-bg-end));
+    color: var(--text);
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+/* keep the inner content constrained and centered */
+.header-inner{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+/* profile */
+.profile-pic{
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid rgba(43,131,199,0.12);
+    box-shadow: 0 8px 20px rgba(16,24,40,0.06);
+    flex-shrink: 0;
+}
+
+/* header text */
+.header-info .name{
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    color: var(--text);
+    text-shadow: none;
+}
+.header-info .title{
+    margin: 6px 0 8px;
+    color: var(--muted);
+    font-size: 14px;
+}
+.meta{
+    color: var(--muted);
+    font-size: 13px;
+}
+.meta .email{
+    color: var(--accent-2);
+    font-weight: 600;
+}
+
+/* actions */
+.header-actions{
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.cta{
+    display: inline-block;
+    background: linear-gradient(90deg,var(--accent-1),var(--accent-2));
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(43,131,199,0.08);
+}
+.secondary{
+    display: inline-block;
+    background: transparent;
+    border: 1px solid rgba(0,0,0,0.06);
+    color: var(--muted);
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* ensure no horizontal scroll from viewport-sized elements */
+html,body,#root{ width:100%; overflow-x:hidden; box-sizing:border-box; }
+
+/* ...existing code... */
+:root{
+  --accent-1: #7ad7ff;
+  --accent-2: #2b83c7;
+  --page-bg-start: rgba(250,253,255,0.6);
+  --page-bg-end:   rgba(245,249,255,0.3);
+  --text: #0f1724;
+  --muted: #6b7280;
+}
+
+/* make header background match other component color */
+.header{
+    position: relative;
+    width: 100%;
+    left: 0;
+    right: 0;
+    padding: 28px 0;
+    background: linear-gradient(180deg, var(--page-bg-start), var(--page-bg-end));
+    color: var(--text);
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+/* keep the inner content constrained and centered */
+.header-inner{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+/* profile */
+.profile-pic{
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid rgba(43,131,199,0.12);
+    box-shadow: 0 8px 20px rgba(16,24,40,0.06);
+    flex-shrink: 0;
+}
+
+/* header text */
+.header-info .name{
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    color: var(--text);
+    text-shadow: none;
+}
+.header-info .title{
+    margin: 6px 0 8px;
+    color: var(--muted);
+    font-size: 14px;
+}
+.meta{
+    color: var(--muted);
+    font-size: 13px;
+}
+.meta .email{
+    color: var(--accent-2);
+    font-weight: 600;
+}
+
+/* actions */
+.header-actions{
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.cta{
+    display: inline-block;
+    background: linear-gradient(90deg,var(--accent-1),var(--accent-2));
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(43,131,199,0.08);
+}
+.secondary{
+    display: inline-block;
+    background: transparent;
+    border: 1px solid rgba(0,0,0,0.06);
+    color: var(--muted);
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* ensure no horizontal scroll from viewport-sized elements */
+html,body,#root{ width:100%; overflow-x:hidden; box-sizing:border-box; }
+/* ...existing code... */

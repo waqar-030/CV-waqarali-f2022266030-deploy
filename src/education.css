@@ -1,0 +1,96 @@
+:root{
+  --accent-1: #7ad7ff;
+  --accent-2: #2b83c7;
+  --card-bg: rgba(255,255,255,0.96);
+  --muted: #6b7280;
+  --glass-border: rgba(255,255,255,0.6);
+  --shadow: 0 16px 40px rgba(16,24,40,0.08);
+}
+
+/* full-width section */
+.education{
+  width:100%;
+  padding: 28px 18px;
+  background: linear-gradient(180deg, rgba(250,253,255,0.6), rgba(245,249,255,0.3));
+  display:flex;
+  justify-content:center;
+}
+.education-inner{
+  width: clamp(320px, 92%, 1100px);
+  margin: 0 auto;
+}
+.education h2{
+  margin: 0 0 12px;
+  font-size: 20px;
+  color: #0f1724;
+}
+
+/* list + cards */
+.edu-list{ display:flex; flex-direction:column; gap:14px; }
+
+.edu-card{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  background: var(--card-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: var(--shadow);
+  transition: transform .16s ease, box-shadow .16s ease;
+  opacity: 0;
+  transform: translateY(8px);
+  animation: slideUp .42s cubic-bezier(.2,.9,.2,1) forwards;
+}
+
+/* header row inside card */
+.edu-head{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.edu-icon{
+  width:44px;
+  height:44px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(180deg, rgba(122,215,255,0.16), rgba(43,131,199,0.08));
+  box-shadow: 0 8px 18px rgba(43,131,199,0.06);
+  flex-shrink:0;
+}
+.edu-meta{ flex:1; min-width:0; }
+.edu-degree{ margin:0; font-size:16px; color:#0f1724; font-weight:700; }
+.edu-school{ font-size:13px; color:var(--muted); margin-top:4px; font-weight:600; }
+.edu-period{
+  font-size:13px;
+  color:var(--muted);
+  background: linear-gradient(90deg, rgba(122,215,255,0.12), rgba(43,131,199,0.06));
+  padding:6px 10px;
+  border-radius:8px;
+  white-space:nowrap;
+}
+
+/* notes */
+.edu-notes{ margin:0; color:#263445; line-height:1.45; font-size:14px; }
+
+/* hover */
+.edu-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 34px 60px rgba(16,24,40,0.12);
+}
+
+/* animation */
+@keyframes slideUp{
+  from{ opacity:0; transform: translateY(10px) scale(.996); }
+  to{ opacity:1; transform: translateY(0) scale(1); }
+}
+
+/* responsive */
+@media (max-width: 820px){
+  .education{ padding: 18px 12px; }
+  .edu-head{ gap:10px; }
+  .edu-icon{ width:40px; height:40px; }
+  .edu-period{ padding:5px 8px; }
+}
